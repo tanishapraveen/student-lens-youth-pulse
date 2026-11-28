@@ -1,7 +1,7 @@
 # Student Lens: Youth Pulse
 
 
-Youth Pulse is an interactive concept for helping high school students share ideas about their community and giving city staff a structured way to review that feedback. The current prototype is built around an illustrative **Plano, Texas** pilot.
+Youth Pulse is an interactive concept for helping high school students share ideas about their community and giving city staff a structured way to review that feedback. The current prototype is built around an illustrative Plano, Texas pilot.
 
 
 ## What the prototype demonstrates
